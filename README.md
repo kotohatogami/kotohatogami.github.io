@@ -1,4 +1,5 @@
-# https://kotohatogami.github.io/
+# personal website!
 
-personal website!
+https://kotohatogami.github.io/
+
 
